@@ -1,0 +1,142 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+@theme {
+  --color-bg-app: #0a0a0a;
+  --color-bg-panel: #111111;
+  --color-bg-elevated: #161616;
+  --color-bg-hover: #1a1a1a;
+  --color-bg-input: #0d0d0d;
+  --color-border-dim: #1e1e1e;
+  --color-border-bright: #2a2a2a;
+  --color-text-primary: #d4d4d4;
+  --color-text-secondary: #808080;
+  --color-text-muted: #4a4a4a;
+  --color-text-bright: #ffffff;
+  --color-amber: #ff9800;
+  --color-amber-dim: #b36b00;
+  --color-fin-green: #00c853;
+  --color-fin-red: #ff1744;
+  --color-blue: #2196f3;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Consolas', monospace;
+}
+
+:root {
+  /* Core backgrounds - deep dark like Bloomberg */
+  --bg-app: #0a0a0a;
+  --bg-panel: #111111;
+  --bg-elevated: #161616;
+  --bg-hover: #1a1a1a;
+  --bg-input: #0d0d0d;
+
+  /* Borders */
+  --border: #1e1e1e;
+  --border-bright: #2a2a2a;
+
+  /* Text */
+  --text-primary: #d4d4d4;
+  --text-secondary: #808080;
+  --text-muted: #4a4a4a;
+  --text-bright: #ffffff;
+
+  /* Accents */
+  --amber: #ff9800;
+  --amber-dim: #b36b00;
+  --amber-glow: rgba(255, 152, 0, 0.15);
+  --blue: #2196f3;
+
+  /* Financial */
+  --green: #00c853;
+  --green-bg: rgba(0, 200, 83, 0.08);
+  --green-border: rgba(0, 200, 83, 0.25);
+  --red: #ff1744;
+  --red-bg: rgba(255, 23, 68, 0.08);
+  --red-border: rgba(255, 23, 68, 0.25);
+
+  /* Typography */
+  --sans: 'Inter', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', 'Consolas', monospace;
+
+  --radius: 3px;
+  --gap: 1px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg-app);
+  color: var(--text-primary);
+  font-family: var(--sans);
+  font-size: 12px;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+  height: 100vh;
+  width: 100vw;
+}
+
+a {
+  color: var(--blue);
+  text-decoration: none;
+}
+
+/* Mono utility */
+.mono {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Color utilities */
+.text-green {
+  color: var(--green);
+}
+
+.text-red {
+  color: var(--red);
+}
+
+.text-amber {
+  color: var(--amber);
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+.text-secondary {
+  color: var(--text-secondary);
+}
+
+.text-primary {
+  color: var(--text-primary);
+}
+
+.text-bright {
+  color: var(--text-bright);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-bright);
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
