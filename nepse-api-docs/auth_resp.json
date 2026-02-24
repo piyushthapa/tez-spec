@@ -1,0 +1,1262 @@
+{
+    "data": {
+        "clientDealerMember": {
+            "client": {
+                "accountType": "CLI",
+                "activeStatus": "A",
+                "allowedToTrade": "Y",
+                "blockedDate": null,
+                "clientDealerAddressDetails": null,
+                "clientDealerBankDetail": null,
+                "clientDealerIndividual": null,
+                "clientDealerOrderTypeMappings": null,
+                "clientDealerPerTradeLimits": null,
+                "clientDealerProductMappings": null,
+                "clientDealerTradingLimits": null,
+                "clientDealerType": null,
+                "clientDepositoryDetail": null,
+                "clientGroup": {
+                    "activeStatus": "A",
+                    "clientGroupCode": null,
+                    "clientGroupName": null,
+                    "id": 101
+                },
+                "clientMemberCode": "PT382102",
+                "clientOrDealer": "C",
+                "clientRiskType": null,
+                "collateralByEntities": null,
+                "collateralCalculationMode": 1,
+                "contactNumber": "9862133652",
+                "corporateDetail": null,
+                "corporateOwnershipDetails": null,
+                "displayName": "PIYUSH THAPA",
+                "emailId": null,
+                "id": 1747569,
+                "isCkycAccount": null,
+                "isMarginLendingClient": null,
+                "kycUpload": false,
+                "marginLendingClient": null,
+                "memberBranch": {
+                    "activeStatus": "A",
+                    "branchDistrict": null,
+                    "branchHead": null,
+                    "branchLocation": null,
+                    "branchMunicipality": null,
+                    "branchName": null,
+                    "branchPhoneNumber": null,
+                    "branchProvince": null,
+                    "hidden": null,
+                    "id": 1
+                },
+                "notsUniqueClientCode": "201811021138979",
+                "onlineFundTransfer": null,
+                "onlineOrOffline": 1,
+                "panNumber": "600538109",
+                "parentId": null,
+                "recordType": null,
+                "referredBy": null,
+                "remarks": null,
+                "responseStatus": null,
+                "shortSellMode": 0,
+                "userAgreementChecked": null
+            },
+            "dealer": null,
+            "member": {
+                "activeStatus": "A",
+                "allowToTrade": "Y",
+                "clearingMemberId": "129",
+                "contactPerson": null,
+                "contactPersonDesignation": null,
+                "id": 129,
+                "isMarketMaker": "N",
+                "logoUrl": null,
+                "maxMemberBranch": null,
+                "memberCode": "26",
+                "memberEmail": null,
+                "memberName": "Asian Securities Private Ltd.",
+                "memberOwnerTypeMaster": null,
+                "membershipTypeMaster": null,
+                "notsMemberId": 129,
+                "ownershipId": null,
+                "sebonRegistrationNumber": null,
+                "versionId": 0
+            }
+        },
+        "cookieEnabled": "1",
+        "frList": [
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "MAD",
+                    "functionalityName": "Market Data",
+                    "id": 197
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "CR",
+                    "id": 165,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "C",
+                            "id": 10,
+                            "privilegeName": "Create"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "U",
+                            "id": 13,
+                            "privilegeName": "Update"
+                        }
+                    ],
+                    "roleDescription": "Create Role",
+                    "roleName": "Create Role"
+                }
+            },
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "FM",
+                    "functionalityName": "Fund Management",
+                    "id": 264
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "AD",
+                    "id": 137,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "D",
+                            "id": 12,
+                            "privilegeName": "Delete"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A2",
+                            "id": 25,
+                            "privilegeName": "Approver 2"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "C",
+                            "id": 10,
+                            "privilegeName": "Create"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "U",
+                            "id": 13,
+                            "privilegeName": "Update"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A3",
+                            "id": 26,
+                            "privilegeName": "Approver 3"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A1",
+                            "id": 24,
+                            "privilegeName": "Approver 1"
+                        }
+                    ],
+                    "roleDescription": "Super Admin",
+                    "roleName": "Super Admin"
+                }
+            },
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "MINFO",
+                    "functionalityName": "My Information",
+                    "id": 265
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "VW",
+                    "id": 170,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        }
+                    ],
+                    "roleDescription": "View Role",
+                    "roleName": "View Role"
+                }
+            },
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "OM",
+                    "functionalityName": "Order Management",
+                    "id": 195
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "CR",
+                    "id": 165,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "C",
+                            "id": 10,
+                            "privilegeName": "Create"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "U",
+                            "id": 13,
+                            "privilegeName": "Update"
+                        }
+                    ],
+                    "roleDescription": "Create Role",
+                    "roleName": "Create Role"
+                }
+            },
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "SBI",
+                    "functionalityName": "Settlement Buy Information",
+                    "id": 262
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "AD",
+                    "id": 137,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "D",
+                            "id": 12,
+                            "privilegeName": "Delete"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A2",
+                            "id": 25,
+                            "privilegeName": "Approver 2"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "C",
+                            "id": 10,
+                            "privilegeName": "Create"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "U",
+                            "id": 13,
+                            "privilegeName": "Update"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A3",
+                            "id": 26,
+                            "privilegeName": "Approver 3"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A1",
+                            "id": 24,
+                            "privilegeName": "Approver 1"
+                        }
+                    ],
+                    "roleDescription": "Super Admin",
+                    "roleName": "Super Admin"
+                }
+            },
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "LF",
+                    "functionalityName": "Load Fund",
+                    "id": 225
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "AD",
+                    "id": 137,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "D",
+                            "id": 12,
+                            "privilegeName": "Delete"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A2",
+                            "id": 25,
+                            "privilegeName": "Approver 2"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "C",
+                            "id": 10,
+                            "privilegeName": "Create"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "U",
+                            "id": 13,
+                            "privilegeName": "Update"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A3",
+                            "id": 26,
+                            "privilegeName": "Approver 3"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A1",
+                            "id": 24,
+                            "privilegeName": "Approver 1"
+                        }
+                    ],
+                    "roleDescription": "Super Admin",
+                    "roleName": "Super Admin"
+                }
+            },
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "GL",
+                    "functionalityName": "Top Ten Gainers and Losers",
+                    "id": 189
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "VW",
+                    "id": 170,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        }
+                    ],
+                    "roleDescription": "View Role",
+                    "roleName": "View Role"
+                }
+            },
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "SQ",
+                    "functionalityName": "Stock Quote",
+                    "id": 185
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "VW",
+                    "id": 170,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        }
+                    ],
+                    "roleDescription": "View Role",
+                    "roleName": "View Role"
+                }
+            },
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "MW",
+                    "functionalityName": "Market Watch",
+                    "id": 183
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "VW",
+                    "id": 170,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        }
+                    ],
+                    "roleDescription": "View Role",
+                    "roleName": "View Role"
+                }
+            },
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "PF",
+                    "functionalityName": "Client Portfolio",
+                    "id": 182
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "AD",
+                    "id": 137,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "D",
+                            "id": 12,
+                            "privilegeName": "Delete"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A2",
+                            "id": 25,
+                            "privilegeName": "Approver 2"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "C",
+                            "id": 10,
+                            "privilegeName": "Create"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "U",
+                            "id": 13,
+                            "privilegeName": "Update"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A3",
+                            "id": 26,
+                            "privilegeName": "Approver 3"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A1",
+                            "id": 24,
+                            "privilegeName": "Approver 1"
+                        }
+                    ],
+                    "roleDescription": "Super Admin",
+                    "roleName": "Super Admin"
+                }
+            },
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "OB",
+                    "functionalityName": "Order Book",
+                    "id": 180
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "AD",
+                    "id": 137,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "D",
+                            "id": 12,
+                            "privilegeName": "Delete"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A2",
+                            "id": 25,
+                            "privilegeName": "Approver 2"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "C",
+                            "id": 10,
+                            "privilegeName": "Create"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "U",
+                            "id": 13,
+                            "privilegeName": "Update"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A3",
+                            "id": 26,
+                            "privilegeName": "Approver 3"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A1",
+                            "id": 24,
+                            "privilegeName": "Approver 1"
+                        }
+                    ],
+                    "roleDescription": "Super Admin",
+                    "roleName": "Super Admin"
+                }
+            },
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "TB",
+                    "functionalityName": "Trade Book",
+                    "id": 181
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "VW",
+                    "id": 170,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        }
+                    ],
+                    "roleDescription": "View Role",
+                    "roleName": "View Role"
+                }
+            },
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "DH",
+                    "functionalityName": "DP Holding",
+                    "id": 239
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "CR",
+                    "id": 165,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "C",
+                            "id": 10,
+                            "privilegeName": "Create"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "U",
+                            "id": 13,
+                            "privilegeName": "Update"
+                        }
+                    ],
+                    "roleDescription": "Create Role",
+                    "roleName": "Create Role"
+                }
+            },
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "CCM",
+                    "functionalityName": "Client Collateral Management",
+                    "id": 273
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "AD",
+                    "id": 137,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "D",
+                            "id": 12,
+                            "privilegeName": "Delete"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A2",
+                            "id": 25,
+                            "privilegeName": "Approver 2"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "C",
+                            "id": 10,
+                            "privilegeName": "Create"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "U",
+                            "id": 13,
+                            "privilegeName": "Update"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A3",
+                            "id": 26,
+                            "privilegeName": "Approver 3"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A1",
+                            "id": 24,
+                            "privilegeName": "Approver 1"
+                        }
+                    ],
+                    "roleDescription": "Super Admin",
+                    "roleName": "Super Admin"
+                }
+            },
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "OBH",
+                    "functionalityName": "OrderBook History",
+                    "id": 241
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "VW",
+                    "id": 170,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        }
+                    ],
+                    "roleDescription": "View Role",
+                    "roleName": "View Role"
+                }
+            },
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "CS",
+                    "functionalityName": "Collateral Statement",
+                    "id": 267
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "AD",
+                    "id": 137,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "D",
+                            "id": 12,
+                            "privilegeName": "Delete"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A2",
+                            "id": 25,
+                            "privilegeName": "Approver 2"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "C",
+                            "id": 10,
+                            "privilegeName": "Create"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "U",
+                            "id": 13,
+                            "privilegeName": "Update"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A3",
+                            "id": 26,
+                            "privilegeName": "Approver 3"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A1",
+                            "id": 24,
+                            "privilegeName": "Approver 1"
+                        }
+                    ],
+                    "roleDescription": "Super Admin",
+                    "roleName": "Super Admin"
+                }
+            },
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "SSI",
+                    "functionalityName": "Settlement Sell Information",
+                    "id": 263
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "AD",
+                    "id": 137,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "D",
+                            "id": 12,
+                            "privilegeName": "Delete"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A2",
+                            "id": 25,
+                            "privilegeName": "Approver 2"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "C",
+                            "id": 10,
+                            "privilegeName": "Create"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "U",
+                            "id": 13,
+                            "privilegeName": "Update"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A3",
+                            "id": 26,
+                            "privilegeName": "Approver 3"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A1",
+                            "id": 24,
+                            "privilegeName": "Approver 1"
+                        }
+                    ],
+                    "roleDescription": "Super Admin",
+                    "roleName": "Super Admin"
+                }
+            },
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "CFT",
+                    "functionalityName": "Client Fund Transfer",
+                    "id": 228
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "AD",
+                    "id": 137,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "D",
+                            "id": 12,
+                            "privilegeName": "Delete"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A2",
+                            "id": 25,
+                            "privilegeName": "Approver 2"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "C",
+                            "id": 10,
+                            "privilegeName": "Create"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "U",
+                            "id": 13,
+                            "privilegeName": "Update"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A3",
+                            "id": 26,
+                            "privilegeName": "Approver 3"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A1",
+                            "id": 24,
+                            "privilegeName": "Approver 1"
+                        }
+                    ],
+                    "roleDescription": "Super Admin",
+                    "roleName": "Super Admin"
+                }
+            },
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "FW",
+                    "functionalityName": "Fund Withdrawal",
+                    "id": 226
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "AD",
+                    "id": 137,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "D",
+                            "id": 12,
+                            "privilegeName": "Delete"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A2",
+                            "id": 25,
+                            "privilegeName": "Approver 2"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "C",
+                            "id": 10,
+                            "privilegeName": "Create"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "U",
+                            "id": 13,
+                            "privilegeName": "Update"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A3",
+                            "id": 26,
+                            "privilegeName": "Approver 3"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A1",
+                            "id": 24,
+                            "privilegeName": "Approver 1"
+                        }
+                    ],
+                    "roleDescription": "Super Admin",
+                    "roleName": "Super Admin"
+                }
+            },
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "STLBI",
+                    "functionalityName": "Payment Settlement Information",
+                    "id": 254
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "CR",
+                    "id": 165,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "C",
+                            "id": 10,
+                            "privilegeName": "Create"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "U",
+                            "id": 13,
+                            "privilegeName": "Update"
+                        }
+                    ],
+                    "roleDescription": "Create Role",
+                    "roleName": "Create Role"
+                }
+            },
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "WS",
+                    "functionalityName": "Fund Withdrawal Status",
+                    "id": 256
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "VW",
+                    "id": 170,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        }
+                    ],
+                    "roleDescription": "View Role",
+                    "roleName": "View Role"
+                }
+            },
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "MLNWS",
+                    "functionalityName": "News",
+                    "id": 219
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "VW",
+                    "id": 170,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        }
+                    ],
+                    "roleDescription": "View Role",
+                    "roleName": "View Role"
+                }
+            },
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "ML",
+                    "functionalityName": "News / Messages",
+                    "id": 186
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "VW",
+                    "id": 170,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        }
+                    ],
+                    "roleDescription": "View Role",
+                    "roleName": "View Role"
+                }
+            },
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "DNAS",
+                    "functionalityName": "Check DNA Status",
+                    "id": 250
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "VW",
+                    "id": 170,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        }
+                    ],
+                    "roleDescription": "View Role",
+                    "roleName": "View Role"
+                }
+            },
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "MWDC",
+                    "functionalityName": "Top 25 Last Traded Securities",
+                    "id": 248
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "VW",
+                    "id": 170,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        }
+                    ],
+                    "roleDescription": "View Role",
+                    "roleName": "View Role"
+                }
+            },
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "CLTS",
+                    "functionalityName": "Client Search",
+                    "id": 213
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "VW",
+                    "id": 170,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        }
+                    ],
+                    "roleDescription": "View Role",
+                    "roleName": "View Role"
+                }
+            },
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "MCOE",
+                    "functionalityName": "Place Normal Orders",
+                    "id": 179
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "AD",
+                    "id": 137,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "D",
+                            "id": 12,
+                            "privilegeName": "Delete"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A2",
+                            "id": 25,
+                            "privilegeName": "Approver 2"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "C",
+                            "id": 10,
+                            "privilegeName": "Create"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "U",
+                            "id": 13,
+                            "privilegeName": "Update"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A3",
+                            "id": 26,
+                            "privilegeName": "Approver 3"
+                        },
+                        {
+                            "activeStatus": "A",
+                            "code": "A1",
+                            "id": 24,
+                            "privilegeName": "Approver 1"
+                        }
+                    ],
+                    "roleDescription": "Super Admin",
+                    "roleName": "Super Admin"
+                }
+            },
+            {
+                "functionality": {
+                    "activeStatus": "A",
+                    "code": "TBH",
+                    "functionalityName": "TradeBook History",
+                    "id": 242
+                },
+                "role": {
+                    "activeStatus": "A",
+                    "code": "VW",
+                    "id": 170,
+                    "privileges": [
+                        {
+                            "activeStatus": "A",
+                            "code": "R",
+                            "id": 11,
+                            "privilegeName": "Read"
+                        }
+                    ],
+                    "roleDescription": "View Role",
+                    "roleName": "View Role"
+                }
+            }
+        ],
+        "gridConfig": "{}",
+        "sessionId": 12,
+        "user": {
+            "accountDisabled": "N",
+            "activeStatus": "A",
+            "clientMappingEnabled": false,
+            "contactNumber": "9862133652",
+            "department": {
+                "activeStatus": "I",
+                "comments": null,
+                "departmentDescription": "Department by defualt for external user",
+                "departmentName": "External User",
+                "department_Description": "Department by defualt for external user",
+                "department_Name": "External User",
+                "headDepartmentId": 26,
+                "id": 80
+            },
+            "designation": null,
+            "displayName": "PIYUSH THAPA",
+            "emailId": "piyushthapa74@gmail.com",
+            "id": 161515,
+            "isFirstLogin": "N",
+            "loginAttempts": 0,
+            "memberBranch": {
+                "activeStatus": "A",
+                "branchDistrict": null,
+                "branchHead": null,
+                "branchLocation": "Kathmandu",
+                "branchMunicipality": null,
+                "branchName": "Kathmandu",
+                "branchPhoneNumber": null,
+                "branchProvince": null,
+                "hidden": false,
+                "id": 1
+            },
+            "passwordExpirationDate": "2026-03-09",
+            "passwordResetCount": 3,
+            "userDetail": {
+                "activeStatus": "A",
+                "addressField1": "TINGHUMATI",
+                "country": {
+                    "activeStatus": "A",
+                    "country": "Nepal",
+                    "countryCode": "NPR",
+                    "currency": "Rupees",
+                    "currencySymbol": "?",
+                    "id": 82
+                },
+                "dateOfBirth": "1994-02-07",
+                "emailId": "piyushthapa74@gmail.com",
+                "externalUserId": 0,
+                "firstName": "PIYUSH",
+                "gender": "M",
+                "id": 117152,
+                "lastname": "THAPA",
+                "middleName": "",
+                "notificationCount": 41576,
+                "phoneNumber1": "9860974706",
+                "postcode": null,
+                "town": "Kathmandu",
+                "versionId": 2
+            },
+            "userName": "PT382102",
+            "userRegistrationDetails": null,
+            "userTypeUserDetails": [
+                {
+                    "activeStatus": "A",
+                    "fromDate": "2018-11-06",
+                    "id": 149066,
+                    "toDate": null,
+                    "userType": {
+                        "activeStatus": "A",
+                        "category": "ExternalUser",
+                        "department": null,
+                        "expirationDate": null,
+                        "id": 55,
+                        "typeName": "Client"
+                    }
+                }
+            ],
+            "versionId": 18
+        }
+    },
+    "level": "OAUTH",
+    "message": "userDetails",
+    "status": "202"
+}

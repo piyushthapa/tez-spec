@@ -1,0 +1,16 @@
+[package]
+name = "nepse-cli"
+version = "0.1.0"
+edition = "2021"
+description = "CLI for interacting with the NEPSE API"
+
+[dependencies]
+nepse-api = { path = "../nepse-api" }
+tokio = { version = "1", features = ["full"] }
+clap = { version = "4", features = ["derive"] }
+rpassword = "7"
+tempfile = "3"
+viuer = "0.9"
+image = "0.25"
+chrono = "0.4"
+serde_json = "1"
